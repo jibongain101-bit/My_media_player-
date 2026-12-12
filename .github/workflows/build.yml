@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Create project files from https://github.com/jibongain101-bit/My_media_player-/blob/main/XENO-all-files-copy-paste%20(4).md
+      - name: Create project files from XENO-all-files-copy-paste (4).md
         run: |
           python3 - <<'PY'
           import re, os
