@@ -12,7 +12,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import re, os
-          s = open("XENO-all-files-copy-paste.md", encoding="utf-8").read()
+          s = open("XENO-all-files-copy-paste (4).md", encoding="utf-8").read()
           items = re.findall(r"## \d+\. `([^`]+)`\n\n```[a-z]*\n(.*?)\n```\n", s, re.S)
           print("files found:", len(items))
           for path, body in items:
